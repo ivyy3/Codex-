@@ -1,4 +1,4 @@
-# Codex4HMPC
+# Codex 鸿蒙平板
 
 HarmonyOS (arm64) packaging of the Codex desktop client.
 
